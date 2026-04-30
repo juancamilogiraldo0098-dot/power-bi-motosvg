@@ -1,0 +1,52 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- RUEDAS -->
+  <circle id="RUEDAS" cx="200" cy="300" r="60" fill="#cccccc"/>
+  <circle id="RUEDAS" cx="600" cy="300" r="60" fill="#cccccc"/>
+
+  <!-- MOTOR -->
+  <rect id="MOTOR" x="350" y="220" width="120" height="80" fill="#cccccc"/>
+
+  <!-- TRANSMISION -->
+  <rect id="TRANSMISION" x="280" y="260" width="120" height="40" fill="#cccccc"/>
+
+  <!-- CHASIS -->
+  <polygon id="CHASIS" points="300,180 500,180 450,260 350,260" fill="#cccccc"/>
+
+  <!-- MANUBRIO -->
+  <rect id="MANUBRIO" x="520" y="120" width="100" height="20" fill="#cccccc"/>
+
+  <!-- FRENOS -->
+  <circle id="FRENOS" cx="200" cy="300" r="25" fill="#aaaaaa"/>
+  <circle id="FRENOS" cx="600" cy="300" r="25" fill="#aaaaaa"/>
+
+  <!-- TANQUE + CARENAJE -->
+  <polygon id="TANQUE_CARENAJE" points="380,140 520,140 500,200 360,200" fill="#cccccc"/>
+
+  <!-- FAROLA / STOP -->
+  <circle id="FAROLA_STOP" cx="650" cy="180" r="20" fill="#cccccc"/>
+  <circle id="FAROLA_STOP" cx="150" cy="220" r="15" fill="#cccccc"/>
+
+  <!-- SUSPENSION -->
+  <rect id="SUSPENSION" x="580" y="200" width="20" height="100" fill="#cccccc"/>
+  <rect id="SUSPENSION" x="300" y="200" width="20" height="100" fill="#cccccc"/>
+
+  <!-- ASIENTO -->
+  <rect id="ASIENTO" x="320" y="160" width="120" height="30" fill="#cccccc"/>
+
+  <!-- ESCAPE -->
+  <rect id="ESCAPE" x="300" y="300" width="200" height="20" fill="#cccccc"/>
+
+  <!-- RADIADOR -->
+  <rect id="RADIADOR" x="500" y="220" width="40" height="60" fill="#cccccc"/>
+
+  <!-- GUARDABARROS -->
+  <rect id="GUARDABARROS" x="560" y="260" width="80" height="20" fill="#cccccc"/>
+
+  <!-- REPOSAPIE -->
+  <rect id="REPOSAPIE" x="420" y="300" width="40" height="15" fill="#cccccc"/>
+
+  <!-- SISTEMA ELECTRICO -->
+  <rect id="SISTEMA_ELECTRICO" x="450" y="180" width="50" height="30" fill="#cccccc"/>
+
+</svg>
